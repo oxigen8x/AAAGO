@@ -132,7 +132,7 @@
     Object.keys(nuovo.sezioni).forEach(function (r) { nuovo.sezioni[r].eventi.forEach(function (e) { if (!tutti[e.url] || r === 'cinema') tutti[e.url] = { e: e, r: r }; }); });
     await aGruppi(Object.keys(tutti), 2, async function (u) {
       var x = tutti[u], cinema = x.r === 'cinema', v = (cinema ? prima.film : prima.dettagli)[u], durata = (x.e.a >= oggi ? 2 : 72) * ORA_MS, firma = x.e.titolo + x.e.da + x.e.a;
-      if (!v || v.firma !== firma || !v.letto || ora - v.letto > durata) {
+      if (!v || v.firma !== firma || (v.letto ? ora - v.letto > durata : x.e.a >= oggi)) {
         try {
           var doc = await pagina(u);
           if (cinema) { var f = film(doc); if (!f.length && v) throw new Error('Film non trovati: ' + u); v = { letto: ora, firma: firma, lista: f }; }
