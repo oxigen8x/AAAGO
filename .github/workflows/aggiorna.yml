@@ -1,1 +1,62 @@
+name: Aggiorna le TV
 
+on:
+  schedule:
+    - cron: '23 4-22 * * *' # ogni ora, dalle 5-6 alle 23-24 ora italiana
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tv
+  cancel-in-progress: false
+
+jobs:
+  tv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Legge la programmazione dal sito
+        id: leggi
+        continue-on-error: true
+        run: |
+          cd strumenti
+          npm ci --no-audit --no-fund
+          npm run genera
+        env:
+          TZ: Europe/Rome
+      - name: Salva le novità
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/dati.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Programmazione aggiornata dal sito'
+            git push
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 2592000 ]; then
+            # dopo 60 giorni senza modifiche GitHub sospende gli aggiornamenti automatici
+            git commit --allow-empty -m 'Repository attivo'
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: pubblica
+        uses: actions/deploy-pages@v5
+      - name: Segnala se il sito non si è potuto leggere
+        if: steps.leggi.outcome == 'failure'
+        run: |
+          echo '::error::Il sito non ha risposto: le TV mostrano gli ultimi dati validi.'
+          exit 1
