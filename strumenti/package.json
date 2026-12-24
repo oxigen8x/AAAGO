@@ -1,0 +1,1 @@
+{ "name": "aa-tv-strumenti", "private": true, "type": "module", "scripts": { "genera": "node genera.mjs" }, "dependencies": { "jsdom": "31.3.0" } }
