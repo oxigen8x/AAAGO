@@ -1,5 +1,61 @@
 {
  "sezioni": {
+  "altri": {
+   "url": "/events/categories/altri-eventi-stagione-2026-2027/",
+   "anno": 26,
+   "copertina": "",
+   "eventi": [
+    {
+     "url": "/events/il-palazzo-incantato-3-4-ottobre/",
+     "titolo": "IL PALAZZO INCANTATO",
+     "img": "/wp-content/uploads/2023/05/600x402-palazzo-incantato.jpg",
+     "da": "2026-10-03",
+     "a": "2026-10-04"
+    },
+    {
+     "url": "/events/il-canto-di-natale-2026/",
+     "titolo": "IL CANTO DI NATALE 2026",
+     "img": "/wp-content/uploads/2026/11/600x402-canto-nata-le.jpg",
+     "da": "2026-12-05",
+     "a": "2026-12-20"
+    }
+   ]
+  },
+  "cinema": {
+   "url": "/events/categories/cinema-2026-2027/",
+   "anno": 26,
+   "copertina": "",
+   "eventi": [
+    {
+     "url": "/events/01-circuito-cinema-dal-5-ottobre/",
+     "titolo": "01 > Circuito Cinema dal 05 ottobre",
+     "img": "/wp-content/uploads/2026/09/600X402-PRIMO-CIRCUITO-CINEMA-CORMONS-26.27.jpg",
+     "da": "2026-10-05",
+     "a": "2026-10-26"
+    },
+    {
+     "url": "/events/01-circuito-cinema-dal-09-novembre/",
+     "titolo": "02 > Circuito Cinema dal 09 novembre",
+     "img": "/wp-content/uploads/2026/10/600x402-secondo-circuito-cinema-cormons.jpg",
+     "da": "2026-11-09",
+     "a": "2026-11-30"
+    },
+    {
+     "url": "/events/02-circuito-cinema-dal-07-dicembre/",
+     "titolo": "03 > Cinema dal 07 dicembre",
+     "img": "/wp-content/uploads/2026/12/600x402-cine-dicembre.jpg",
+     "da": "2026-12-07",
+     "a": "2027-01-04"
+    },
+    {
+     "url": "/events/circuito-cinema-dal-11-gennaio/",
+     "titolo": "04 > Circuito Cinema dall'11 gennaio",
+     "img": "/wp-content/uploads/2026/12/600x402-primocine-27.jpg",
+     "da": "2027-01-11",
+     "a": "2027-02-01"
+    }
+   ]
+  },
   "cormons": {
    "url": "/events/categories/teatro-di-cormons-stagione-2026-2027/",
    "anno": 26,
@@ -88,6 +144,27 @@
      "img": "/wp-content/uploads/2026/09/12_oblivion.jpg",
      "da": "2027-04-14",
      "a": "2027-04-14"
+    }
+   ]
+  },
+  "danza": {
+   "url": "/events/categories/danza-2026-2027/",
+   "anno": 26,
+   "copertina": "",
+   "eventi": [
+    {
+     "url": "/events/visavi-gorizia-dance-festival-2026/",
+     "titolo": "VISAVÌ GORIZIA DANCE FESTIVAL 2026",
+     "img": "/wp-content/uploads/2026/10/600x402.jpg",
+     "da": "2026-10-14",
+     "a": "2026-10-18"
+    },
+    {
+     "url": "/events/il-lago-dei-cigni-cormons-teatro-26-27/",
+     "titolo": "IL LAGO DEI CIGNI",
+     "img": "/wp-content/uploads/2026/09/03_il-lago-dei-cigni.jpg",
+     "da": "2026-12-08",
+     "a": "2026-12-08"
     }
    ]
   },
@@ -259,24 +336,17 @@
     }
    ]
   },
-  "altri": {
-   "url": "/events/categories/altri-eventi-stagione-2026-2027/",
+  "laboratori": {
+   "url": "/events/categories/laboratori-2026-2027/",
    "anno": 26,
    "copertina": "",
    "eventi": [
     {
-     "url": "/events/il-palazzo-incantato-3-4-ottobre/",
-     "titolo": "IL PALAZZO INCANTATO",
-     "img": "/wp-content/uploads/2023/05/600x402-palazzo-incantato.jpg",
-     "da": "2026-10-03",
-     "a": "2026-10-04"
-    },
-    {
-     "url": "/events/il-canto-di-natale-2026/",
-     "titolo": "IL CANTO DI NATALE 2026",
-     "img": "/wp-content/uploads/2026/11/600x402-canto-nata-le.jpg",
-     "da": "2026-12-05",
-     "a": "2026-12-20"
+     "url": "/events/corso-di-teatro-26-27/",
+     "titolo": "CORSO DI TEATRO 26/27",
+     "img": "/wp-content/uploads/2022/10/600x402-corso-di-teatro-neutro.jpg",
+     "da": "2026-11-05",
+     "a": "2026-11-05"
     }
    ]
   },
@@ -377,278 +447,17 @@
      "a": "2026-11-09"
     }
    ]
-  },
-  "danza": {
-   "url": "/events/categories/danza-2026-2027/",
-   "anno": 26,
-   "copertina": "",
-   "eventi": [
-    {
-     "url": "/events/visavi-gorizia-dance-festival-2026/",
-     "titolo": "VISAVÌ GORIZIA DANCE FESTIVAL 2026",
-     "img": "/wp-content/uploads/2026/10/600x402.jpg",
-     "da": "2026-10-14",
-     "a": "2026-10-18"
-    },
-    {
-     "url": "/events/il-lago-dei-cigni-cormons-teatro-26-27/",
-     "titolo": "IL LAGO DEI CIGNI",
-     "img": "/wp-content/uploads/2026/09/03_il-lago-dei-cigni.jpg",
-     "da": "2026-12-08",
-     "a": "2026-12-08"
-    }
-   ]
-  },
-  "cinema": {
-   "url": "/events/categories/cinema-2026-2027/",
-   "anno": 26,
-   "copertina": "",
-   "eventi": [
-    {
-     "url": "/events/01-circuito-cinema-dal-5-ottobre/",
-     "titolo": "01 > Circuito Cinema dal 05 ottobre",
-     "img": "/wp-content/uploads/2026/09/600X402-PRIMO-CIRCUITO-CINEMA-CORMONS-26.27.jpg",
-     "da": "2026-10-05",
-     "a": "2026-10-26"
-    },
-    {
-     "url": "/events/01-circuito-cinema-dal-09-novembre/",
-     "titolo": "02 > Circuito Cinema dal 09 novembre",
-     "img": "/wp-content/uploads/2026/10/600x402-secondo-circuito-cinema-cormons.jpg",
-     "da": "2026-11-09",
-     "a": "2026-11-30"
-    },
-    {
-     "url": "/events/02-circuito-cinema-dal-07-dicembre/",
-     "titolo": "03 > Cinema dal 07 dicembre",
-     "img": "/wp-content/uploads/2026/12/600x402-cine-dicembre.jpg",
-     "da": "2026-12-07",
-     "a": "2027-01-04"
-    },
-    {
-     "url": "/events/circuito-cinema-dal-11-gennaio/",
-     "titolo": "04 > Circuito Cinema dall'11 gennaio",
-     "img": "/wp-content/uploads/2026/12/600x402-primocine-27.jpg",
-     "da": "2027-01-11",
-     "a": "2027-02-01"
-    }
-   ]
-  },
-  "laboratori": {
-   "url": "/events/categories/laboratori-2026-2027/",
-   "anno": 26,
-   "copertina": "",
-   "eventi": [
-    {
-     "url": "/events/corso-di-teatro-26-27/",
-     "titolo": "CORSO DI TEATRO 26/27",
-     "img": "/wp-content/uploads/2022/10/600x402-corso-di-teatro-neutro.jpg",
-     "da": "2026-11-05",
-     "a": "2026-11-05"
-    }
-   ]
   }
  },
  "dettagli": {
-  "/events/madre-per-sempre-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/scandalo-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/il-lago-dei-cigni-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/limportanza-di-chiamarsi-ernesto/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
   "/events/ahi-maria-un-teatro-canzone-per-rino-gaetano-cormons-teatro-26-27/": {
    "ora": "21:00",
-   "citta": "Cormons",
+   "citta": "",
    "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
    "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/tartufo-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "NELLA SUA CELEBRE SATIRA MOLIÈRE RACCONTA CON IRONIA IL POTERE DELLA MANIPOLAZIONE E L’IPOCRISIA DELLA SOCIETÀ.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/la-mandragola-cormons-teatro/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "LA FIRENZE DI MACHIAVELLI DIVENTA UNA CITY GLOBALE: TRA FINANZA E POTERE, L’INGANNO È STRATEGIA.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/tre-variazioni-della-vita-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "UNA SERATA TRA AMICI SI MOLTIPLICA IN TRE PUNTI DI VISTA, SVELANDO VERITÀ E PERCEZIONI DIVERSE.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/argo-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "TRE GENERAZIONI DI DONNE RIPERCORRONO L’ESODO ISTRIANO, TRASFORMANDO LA MEMORIA IN RIFLESSIONE.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/scaramuccia-una-commedia-dell-arte-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/oltre-il-giardino-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "IL CANDORE DEL GIARDINIERE CHANCE METTE IN CRISI UN MONDO DOMINATO DA POTERE E APPARENZA.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/oblivion-in-win-for-life-cormons-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
-   "sotto": "Se la Fortuna suona alla porta, tu che fai? Accetti?",
-   "data": "",
-   "firma": ""
-  },
-  "/events/ocio-alla-debegnac-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/la-locandiera-a-long-play-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/marcinelle-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/il-canto-di-natale-2026/": {
-   "ora": "",
-   "citta": "Gradisca",
-   "biglietti": "https://bigliettoveloce.it/spettacolo?id=8887&layout=extern&idSala=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/ottocentesco-gradisca-teatro-fuori-abbonamento-26-27/": {
-   "ora": "20:30",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/gospel-sould-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/l-attrice-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "LA VITA DI ANGELICA PAVAN ATTRAVERSA IL RISORGIMENTO ITALIANO IN UN OMAGGIO AL TEATRO E ALLE DONNE.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/uno-nessuno-centomila-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "VITANGELO MOSCARDA METTE IN DISCUSSIONE OGNI CERTEZZA IN UN VIAGGIO ALLA RICERCA DELLA PROPRIA IDENTITÀ.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/la-lettera-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "PAOLO NANI RACCONTA QUINDICI VOLTE LA STESSA STORIA, TRASFORMANDOLA IN UN’IRRESISTIBILE MACCHINA COMICA.",
-   "data": "",
-   "firma": ""
-  },
-  "/events/la-vita-e-bella-no-e-un-tipo-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/contrazioni-pericolose-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/dracula-a-comedy-of-terrors-gradisca-teatro-26-27/": {
-   "ora": "21:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/una-madre-coraggio-la-errrante-innesti-26-27-gradisca/": {
-   "ora": "20:30",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
-   "sotto": "",
-   "data": "",
-   "firma": ""
+   "data": "2027-01-12",
+   "firma": "AHI MARIA! Un teatro canzone per Rino Gaetano2027-01-122027-01-12",
+   "luogo": "Teatro Comunale di Cormòns"
   },
   "/events/arearea-per-innesti-26-27-gradisca/": {
    "ora": "20:30",
@@ -656,15 +465,16 @@
    "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "AREAREA PER INNESTI2026-11-172026-11-19"
   },
-  "/events/per-sempre-innesti-26-27-gradisca/": {
-   "ora": "20:30",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
-   "sotto": "",
-   "data": "",
-   "firma": ""
+  "/events/argo-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "TRE GENERAZIONI DI DONNE RIPERCORRONO L’ESODO ISTRIANO, TRASFORMANDO LA MEMORIA IN RIFLESSIONE.",
+   "data": "2027-03-04",
+   "firma": "ARGO2027-03-042027-03-04",
+   "luogo": "Teatro Comunale di Cormòns"
   },
   "/events/bebi-il-primo-amore-innesti-26-27-gradisca/": {
    "ora": "20:30",
@@ -672,23 +482,50 @@
    "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "BÉBI. IL PRIMO AMORE2027-01-192027-01-21",
+   "luogo": "Sala Bergamas"
   },
-  "/events/p-come-penelope-innesti-26-27-gradisca/": {
-   "ora": "20:30",
+  "/events/cappuccetto-rosso-nella-pancia-del-lupo-gradisca-26-27/": {
+   "ora": "16:00",
    "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8625",
+   "sotto": "Nella pancia del lupo",
+   "data": "2026-11-08",
+   "firma": "CAPPUCCETTO ROSSO2026-11-082026-11-08"
+  },
+  "/events/contrazioni-pericolose-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "",
+   "data": "2027-03-30",
+   "firma": "CONTRAZIONI PERICOLOSE2027-03-302027-03-30",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/corso-di-teatro-26-27/": {
+   "ora": "18:00",
+   "citta": "Gradisca",
+   "biglietti": "",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "CORSO DI TEATRO 26/272026-11-052026-11-05"
   },
-  "/events/salam-shalom-due-padri-innesti-26-27-gradisca/": {
-   "ora": "20:30",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+  "/events/dracula-a-comedy-of-terrors-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
    "sotto": "",
-   "data": "",
-   "firma": ""
+   "data": "2027-04-16",
+   "firma": "DRACULA A COMEDY OF TERRORS2027-04-162027-04-16",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/gospel-sould-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "Coro gospel John Lakin & friends",
+   "data": "2026-12-21",
+   "firma": "CHRISTMAS GOSPEL CONCERT2026-12-212026-12-21"
   },
   "/events/happy-birth-day-innesti-26-27-gradisca/": {
    "ora": "20:30",
@@ -696,7 +533,126 @@
    "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "Stelle terrestri",
    "data": "",
-   "firma": ""
+   "firma": "HAPPY BIRTH + DAY2027-03-102027-03-12",
+   "luogo": "Sala Bergamas"
+  },
+  "/events/il-canto-di-natale-2026/": {
+   "ora": "",
+   "citta": "Gradisca",
+   "biglietti": "https://bigliettoveloce.it/spettacolo?id=8887&layout=extern&idSala=1325",
+   "sotto": "",
+   "data": "",
+   "firma": "IL CANTO DI NATALE 20262026-12-052026-12-20"
+  },
+  "/events/il-canto-magico-della-foresta-gradisca-2026/": {
+   "ora": "16:00",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8628",
+   "sotto": "",
+   "data": "2027-02-21",
+   "firma": "IL CANTO MAGICO DELLA FORESTA2027-02-212027-02-21",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/il-lago-dei-cigni-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "IL BALLETTO ROMANTICO PER ECCELLENZA RACCONTA UNA STORIA DI AMORE, TRADIMENTO E RISCATTO.",
+   "data": "2026-12-08",
+   "firma": "IL LAGO DEI CIGNI2026-12-082026-12-08"
+  },
+  "/events/il-palazzo-incantato-3-4-ottobre/": {
+   "ora": "18:15",
+   "citta": "",
+   "biglietti": "",
+   "sotto": "Visita teatralizzata a Palazzo Coronini Cronberg",
+   "data": "",
+   "firma": "IL PALAZZO INCANTATO2026-10-032026-10-04"
+  },
+  "/events/il-vestito-nuovo-dellimperatopo-cormons/": {
+   "ora": "16:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8651",
+   "sotto": "La stoffa invisibile di Sarto Topasio",
+   "data": "2027-01-24",
+   "firma": "IL VESTITO NUOVO DELL’IMPERATOPO2027-01-242027-01-24",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/l-attrice-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "LA VITA DI ANGELICA PAVAN ATTRAVERSA IL RISORGIMENTO ITALIANO IN UN OMAGGIO AL TEATRO E ALLE DONNE.",
+   "data": "2027-01-14",
+   "firma": "L'ATTRICE2027-01-142027-01-14",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/la-lettera-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "PAOLO NANI RACCONTA QUINDICI VOLTE LA STESSA STORIA, TRASFORMANDOLA IN UN’IRRESISTIBILE MACCHINA COMICA.",
+   "data": "2027-02-25",
+   "firma": "LA LETTERA2027-02-252027-02-25",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/la-locandiera-a-long-play-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "",
+   "data": "2026-11-12",
+   "firma": "LA LOCANDIERA - A LONG PLAY2026-11-122026-11-12"
+  },
+  "/events/la-mandragola-cormons-teatro/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "LA FIRENZE DI MACHIAVELLI DIVENTA UNA CITY GLOBALE: TRA FINANZA E POTERE, L’INGANNO È STRATEGIA.",
+   "data": "2027-02-10",
+   "firma": "LA MANDRAGOLA2027-02-102027-02-10",
+   "luogo": "Teatro Comunale di Cormòns"
+  },
+  "/events/la-vita-e-bella-no-e-un-tipo-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "",
+   "data": "2027-03-17",
+   "firma": "LA VITA È BELLA? NO, È UN TIPO2027-03-172027-03-17",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/le-avventure-della-famiglia-caccapuzza-cormons/": {
+   "ora": "16:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8649",
+   "sotto": "",
+   "data": "2026-11-29",
+   "firma": "LE AVVENTURE DELLA FAMIGLIA CACCAPUZZA2026-11-292026-11-29"
+  },
+  "/events/limportanza-di-chiamarsi-ernesto/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "EQUIVOCI E GIOCHI DI PAROLE METTONO IN DISCUSSIONE LE APPARENZE NELLA “COMMEDIA PERFETTA” DI OSCAR WILDE.",
+   "data": "2026-12-15",
+   "firma": "L’IMPORTANZA DI CHIAMARSI ERNESTO2026-12-152026-12-15"
+  },
+  "/events/madre-per-sempre-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "IL TESTO DELLA CATALANA BARCELÒ RACCONTA CON IRONIA E TENEREZZA LA MATERNITÀ E I LEGAMI CHE VANNO OLTRE IL SANGUE.",
+   "data": "2026-11-07",
+   "firma": "MADRE PER SEMPRE2026-11-072026-11-07"
+  },
+  "/events/marcinelle-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "",
+   "data": "2026-12-02",
+   "firma": "MARCINELLE. Storia di minatori2026-12-022026-12-02"
   },
   "/events/mia-mamma-fa-il-risotto-innesti-26-27-gradisca/": {
    "ora": "20:30",
@@ -704,15 +660,42 @@
    "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "MIA MAMMA FA IL NOTAIO, MA ANCHE IL RISOTTO2027-03-312027-04-02",
+   "luogo": "Sala Bergamas"
   },
-  "/events/timer-innesti-2026/": {
-   "ora": "20:30",
+  "/events/nevicello-e-il-segreto-di-babbo-natale-gradisca/": {
+   "ora": "16:00",
    "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8626",
    "sotto": "",
-   "data": "",
-   "firma": ""
+   "data": "2026-12-13",
+   "firma": "NEVICELLO E IL SEGRETO DI BABBO NATALE2026-12-132026-12-13"
+  },
+  "/events/oblivion-in-win-for-life-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "Se la Fortuna suona alla porta, tu che fai? Accetti?",
+   "data": "2027-04-14",
+   "firma": "OBLIVION in WIN FOR LIFE2027-04-142027-04-14",
+   "luogo": "Teatro Comunale di Cormòns"
+  },
+  "/events/ocio-alla-debegnac-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "DUE DONNE ABITUATE ALL’AZZARDO DEI CASINÒ D’OLTRECONFINE AFFRONTANO LA SCOMMESSA PIÙ ESTREMA, QUELLA DELLA VERITÀ.",
+   "data": "2026-10-29",
+   "firma": "OCIO ALA DEBEGNAC!2026-10-292026-10-29"
+  },
+  "/events/oltre-il-giardino-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "IL CANDORE DEL GIARDINIERE CHANCE METTE IN CRISI UN MONDO DOMINATO DA POTERE E APPARENZA.",
+   "data": "2027-04-06",
+   "firma": "OLTRE IL GIARDINO2027-04-062027-04-06",
+   "luogo": "Teatro Comunale di Cormòns"
   },
   "/events/ombrelloni-riviera-blues-innesti-26-27-gradisca/": {
    "ora": "20:30",
@@ -720,95 +703,136 @@
    "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "OMBRELLONI. RIVIERA BLUES2027-05-052027-05-07",
+   "luogo": "Sala Bergamas"
   },
-  "/events/il-palazzo-incantato-3-4-ottobre/": {
-   "ora": "",
+  "/events/ottocentesco-gradisca-teatro-fuori-abbonamento-26-27/": {
+   "ora": "20:30",
    "citta": "",
-   "biglietti": "",
-   "sotto": "",
-   "data": "",
-   "firma": ""
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "800 anni di San Francesco",
+   "data": "2026-12-18",
+   "firma": "OTTOCENTESCO2026-12-182026-12-18"
   },
-  "/events/cappuccetto-rosso-nella-pancia-del-lupo-gradisca-26-27/": {
-   "ora": "16:00",
+  "/events/p-come-penelope-innesti-26-27-gradisca/": {
+   "ora": "20:30",
    "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8625",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "P COME PENELOPE2027-02-032027-02-05",
+   "luogo": "Sala Bergamas"
   },
-  "/events/viaggio-nella-scatola-magica-2026/": {
-   "ora": "15:30",
-   "citta": "Cormons",
-   "biglietti": "",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/le-avventure-della-famiglia-caccapuzza-cormons/": {
-   "ora": "16:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8649",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/nevicello-e-il-segreto-di-babbo-natale-gradisca/": {
-   "ora": "16:00",
+  "/events/per-sempre-innesti-26-27-gradisca/": {
+   "ora": "20:30",
    "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8626",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "PER SEMPRE2026-12-092026-12-11"
   },
   "/events/pigiami-cormons/": {
    "ora": "16:00",
    "citta": "Cormons",
    "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8650",
    "sotto": "",
+   "data": "2026-12-20",
+   "firma": "PIGIAMI2026-12-202026-12-20"
+  },
+  "/events/salam-shalom-due-padri-innesti-26-27-gradisca/": {
+   "ora": "20:30",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+   "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "SALĀM/SHALOM. DUE PADRI2027-02-172027-02-19",
+   "luogo": "Sala Bergamas"
+  },
+  "/events/scandalo-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "UNA SCRITTRICE CINQUANTENNE SFIDA CONVENZIONI E PREGIUDIZI VIVENDO UN’IMPREVISTA STORIA D’AMORE.",
+   "data": "2026-11-25",
+   "firma": "SCANDALO2026-11-252026-11-25"
+  },
+  "/events/scaramuccia-una-commedia-dell-arte-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "",
+   "data": "2027-03-16",
+   "firma": "SCARAMUCCIA. Una commedia dell'arte2027-03-162027-03-16",
+   "luogo": "Teatro Comunale di Cormòns"
   },
   "/events/storia-di-pinocchio/": {
    "ora": "16:00",
    "citta": "Gradisca",
    "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8627",
    "sotto": "",
-   "data": "",
-   "firma": ""
+   "data": "2027-01-10",
+   "firma": "STORIA DI PINOCCHIO2027-01-102027-01-10",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
   },
-  "/events/il-vestito-nuovo-dellimperatopo-cormons/": {
-   "ora": "16:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8651",
-   "sotto": "La stoffa invisibile di Sarto Topasio",
-   "data": "",
-   "firma": ""
-  },
-  "/events/winnie-the-pooh-cormons-26-27/": {
-   "ora": "16:00",
-   "citta": "Cormons",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8652",
-   "sotto": "",
-   "data": "",
-   "firma": ""
-  },
-  "/events/il-canto-magico-della-foresta-gradisca-2026/": {
-   "ora": "16:00",
-   "citta": "Gradisca",
-   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8628",
-   "sotto": "",
-   "data": "",
-   "firma": ""
+  "/events/tartufo-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "NELLA SUA CELEBRE SATIRA MOLIÈRE RACCONTA CON IRONIA IL POTERE DELLA MANIPOLAZIONE E L’IPOCRISIA DELLA SOCIETÀ.",
+   "data": "2027-01-29",
+   "firma": "TARTUFO2027-01-292027-01-29",
+   "luogo": "Teatro Comunale di Cormòns"
   },
   "/events/teatro-scuola-2026-2027/": {
-   "ora": "",
+   "ora": "9:30",
    "citta": "",
    "biglietti": "",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "Teatro SCUOLA 2026/20272026-11-092026-11-09"
+  },
+  "/events/timer-innesti-2026/": {
+   "ora": "20:30",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+   "sotto": "",
+   "data": "",
+   "firma": "TIMER2027-04-202027-04-22",
+   "luogo": "Sala Bergamas"
+  },
+  "/events/tre-variazioni-della-vita-cormons-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1326",
+   "sotto": "UNA SERATA TRA AMICI SI MOLTIPLICA IN TRE PUNTI DI VISTA, SVELANDO VERITÀ E PERCEZIONI DIVERSE.",
+   "data": "2027-02-23",
+   "firma": "TRE VARIAZIONI DELLA VITA2027-02-232027-02-23",
+   "luogo": "Teatro Comunale di Cormòns"
+  },
+  "/events/una-madre-coraggio-la-errrante-innesti-26-27-gradisca/": {
+   "ora": "20:30",
+   "citta": "Gradisca",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=978",
+   "sotto": "",
+   "data": "",
+   "firma": "UNA MADRE CORAGGIO_LA ERRANTE2026-11-042026-11-06"
+  },
+  "/events/uno-nessuno-centomila-gradisca-teatro-26-27/": {
+   "ora": "21:00",
+   "citta": "",
+   "biglietti": "https://www.bigliettoveloce.it/sala?id=1325",
+   "sotto": "VITANGELO MOSCARDA METTE IN DISCUSSIONE OGNI CERTEZZA IN UN VIAGGIO ALLA RICERCA DELLA PROPRIA IDENTITÀ.",
+   "data": "2027-02-08",
+   "firma": "UNO NESSUNO CENTOMILA2027-02-082027-02-08",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
+  },
+  "/events/viaggio-nella-scatola-magica-2026/": {
+   "ora": "15:30",
+   "citta": "Cormons",
+   "biglietti": "https://bigliettoveloce.it/spettacolo?id=8869&layout=extern&idSala=1101",
+   "sotto": "visita guidata teatralizzata negli spazi segreti del Teatro Comunale di Cormons",
+   "data": "",
+   "firma": "VIAGGIO NELLA SCATOLA MAGICA2026-11-142026-11-15"
   },
   "/events/visavi-gorizia-dance-festival-2026/": {
    "ora": "",
@@ -816,53 +840,21 @@
    "biglietti": "",
    "sotto": "",
    "data": "",
-   "firma": ""
+   "firma": "VISAVÌ GORIZIA DANCE FESTIVAL 20262026-10-142026-10-18"
   },
-  "/events/corso-di-teatro-26-27/": {
-   "ora": "",
-   "citta": "Gradisca",
-   "biglietti": "",
+  "/events/winnie-the-pooh-cormons-26-27/": {
+   "ora": "16:00",
+   "citta": "Cormons",
+   "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8652",
    "sotto": "",
-   "data": "",
-   "firma": ""
+   "data": "2027-03-07",
+   "firma": "WINNIE THE POOH Ora abbiamo 6 anni2027-01-242027-01-24",
+   "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
   }
  },
  "film": {
-  "/events/01-circuito-cinema-dal-5-ottobre/": {
-   "firma": "",
-   "lista": [
-    {
-     "titolo": "THE INVITE",
-     "da": "2026-10-05",
-     "a": "2026-10-05",
-     "ora": "20:30",
-     "film": true
-    },
-    {
-     "titolo": "SERPENTI",
-     "da": "2026-10-12",
-     "a": "2026-10-12",
-     "ora": "20:30",
-     "film": true
-    },
-    {
-     "titolo": "NAZA",
-     "da": "2026-10-19",
-     "a": "2026-10-19",
-     "ora": "20:30",
-     "film": true
-    },
-    {
-     "titolo": "DIGGER",
-     "da": "2026-10-26",
-     "a": "2026-10-26",
-     "ora": "20:30",
-     "film": true
-    }
-   ]
-  },
   "/events/01-circuito-cinema-dal-09-novembre/": {
-   "firma": "",
+   "firma": "02 > Circuito Cinema dal 09 novembre2026-11-092026-11-30",
    "lista": [
     {
      "titolo": "FATHERLAND",
@@ -894,8 +886,41 @@
     }
    ]
   },
+  "/events/01-circuito-cinema-dal-5-ottobre/": {
+   "firma": "01 > Circuito Cinema dal 05 ottobre2026-10-052026-10-26",
+   "lista": [
+    {
+     "titolo": "THE INVITE",
+     "da": "2026-10-05",
+     "a": "2026-10-05",
+     "ora": "20:30",
+     "film": true
+    },
+    {
+     "titolo": "SERPENTI",
+     "da": "2026-10-12",
+     "a": "2026-10-12",
+     "ora": "20:30",
+     "film": true
+    },
+    {
+     "titolo": "NAZA",
+     "da": "2026-10-19",
+     "a": "2026-10-19",
+     "ora": "20:30",
+     "film": true
+    },
+    {
+     "titolo": "DIGGER",
+     "da": "2026-10-26",
+     "a": "2026-10-26",
+     "ora": "20:30",
+     "film": true
+    }
+   ]
+  },
   "/events/02-circuito-cinema-dal-07-dicembre/": {
-   "firma": "",
+   "firma": "03 > Cinema dal 07 dicembre2026-12-072027-01-04",
    "lista": [
     {
      "titolo": "LA CITTÀ DEI VIVI",
@@ -935,7 +960,7 @@
    ]
   },
   "/events/circuito-cinema-dal-11-gennaio/": {
-   "firma": "",
+   "firma": "04 > Circuito Cinema dall'11 gennaio2027-01-112027-02-01",
    "lista": [
     {
      "titolo": "IL CANTO DELLA FORESTA",
