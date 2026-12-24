@@ -420,18 +420,18 @@
      "a": "2027-01-24"
     },
     {
-     "url": "/events/winnie-the-pooh-cormons-26-27/",
-     "titolo": "WINNIE THE POOH Ora abbiamo 6 anni",
-     "img": "/wp-content/uploads/2026/10/10-600x402-TG-R-C-Winnie.jpg",
-     "da": "2027-03-07",
-     "a": "2027-03-07"
-    },
-    {
      "url": "/events/il-canto-magico-della-foresta-gradisca-2026/",
      "titolo": "IL CANTO MAGICO DELLA FORESTA",
      "img": "/wp-content/uploads/2020/10/canto.jpg",
      "da": "2027-02-21",
      "a": "2027-02-21"
+    },
+    {
+     "url": "/events/winnie-the-pooh-cormons-26-27/",
+     "titolo": "WINNIE THE POOH Ora abbiamo 6 anni",
+     "img": "/wp-content/uploads/2026/10/10-600x402-TG-R-C-Winnie.jpg",
+     "da": "2027-03-07",
+     "a": "2027-03-07"
     }
    ]
   },
@@ -849,7 +849,7 @@
    "biglietti": "https://www.bigliettoveloce.it/spettacolo?id=8652",
    "sotto": "",
    "data": "2027-03-07",
-   "firma": "WINNIE THE POOH Ora abbiamo 6 anni2027-01-242027-01-24",
+   "firma": "WINNIE THE POOH Ora abbiamo 6 anni2027-03-072027-03-07",
    "luogo": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)"
   }
  },
